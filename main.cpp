@@ -1,15 +1,19 @@
 #include <iostream>
 using namespace std;
 
-int fib(int n) {
-    if (n == 1) return 0;
-    if (n == 2) return 1;
-    return fib(n - 1) + fib(n - 2);
+void fib(int n) {
+    int a = 0, b = 1;
+    for (int i = 0; i < n; i++) {
+        cout << a << endl;
+        int next = a + b;
+        a = b;
+        b = next;
+    }
 }
 
 int main() {
     int n;
     cin >> n;
-    cout << fib(n) << endl;
+    fib(n);
     return 0;
 }
